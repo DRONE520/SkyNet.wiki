@@ -1,0 +1,2 @@
+
+![NanoPi-NEO - Интерфейс ввода-вывода общего назначения (GPIO)](https://sun9-14.userapi.com/impg/8HKVMryNLncOTy3Q-3PUNlXj4OULci-zIH8fkw/t5cnwTEcoso.jpg?size=829x320&quality=96&sign=f1c025eb52111b1a67be55fd7786e483&type=album)
