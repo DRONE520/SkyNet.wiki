@@ -1,2 +1,13 @@
+# Составляющие 
 
+* NanoPi NEO
+Схема NanoPi NEO
 ![NanoPi-NEO - Интерфейс ввода-вывода общего назначения (GPIO)](https://sun9-14.userapi.com/impg/8HKVMryNLncOTy3Q-3PUNlXj4OULci-zIH8fkw/t5cnwTEcoso.jpg?size=829x320&quality=96&sign=f1c025eb52111b1a67be55fd7786e483&type=album)
+![NanoPi-NEO ](https://sun9-19.userapi.com/impg/bMuZlmWKVQUWdISl0m_aVixjygNAaC9Puj9_dw/CKkSBgn76eo.jpg?size=1440x1920&quality=96&sign=98ade2c6a791b98a9178106b18559f4c&type=album)
+* Pixhawk 4 Advanced Flight Controller
+![Pixhawk 4](https://ae04.alicdn.com/kf/Hb8b9399c3bb842a9b0827faf96f1537bx/Holybro-Pixhawk-4-Neo-M8N-GPS-PM02-Combo.jpg)
+
+* Провод для подключения
+![Провод для подключения NanoPi NEO к Pixhawk 4](https://sun9-5.userapi.com/impg/2fHWPYfmRE7oSdYsbb2rZC53JLQ5088D_gr9fw/Qir0YqSj5m8.jpg?size=1440x1920&quality=96&sign=e9c74c119053a78ec6b486271d804766&type=album)
+
+# Схема подключения NanoPi NEO к Pixhawk 4
