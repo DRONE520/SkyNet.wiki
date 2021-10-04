@@ -21,4 +21,4 @@
 
 > Другой конец провода подключаем к разъему TELEM2  у Pixhawk 4 Advanced Flight Controller.
 
-![Схема подключения](https://sun9-1.userapi.com/impg/9Ya0V0xsN2T4XXtBMxwqAircs6EkSctNaXoZFg/UM-32dyPn7Y.jpg?size=1078x437&quality=96&sign=294891c47ef2eae3cf33818164b7870a&type=album)
+![Схема подключения](https://sun9-32.userapi.com/impg/r5CWjSFOowPPa3KAvzs8kdXJIu1DesDnqnbqxA/hJVhbZmez8c.jpg?size=1132x413&quality=96&sign=08ac8b440d6ec41b4b1c380799c2a8bc&type=album)
