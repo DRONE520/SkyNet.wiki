@@ -11,3 +11,14 @@
 ![Провод для подключения NanoPi NEO к Pixhawk 4](https://sun9-5.userapi.com/impg/2fHWPYfmRE7oSdYsbb2rZC53JLQ5088D_gr9fw/Qir0YqSj5m8.jpg?size=1440x1920&quality=96&sign=e9c74c119053a78ec6b486271d804766&type=album)
 
 # Схема подключения NanoPi NEO к Pixhawk 4
+
+> Подключаем один конец провода к пинам NanoPi NEO:
+1 -> Отвечающим за питание
+2 -> Земля (Gnd)
+3-4 -> Uart1 - (TX и RX)
+5-6 -> ---
+7-8 -> Uart1 - (RTS и CTS)
+
+> Другой конец провода подключаем к разъему TELEM2  у Pixhawk 4 Advanced Flight Controller.
+
+![Схема подключения](https://sun9-1.userapi.com/impg/9Ya0V0xsN2T4XXtBMxwqAircs6EkSctNaXoZFg/UM-32dyPn7Y.jpg?size=1078x437&quality=96&sign=294891c47ef2eae3cf33818164b7870a&type=album)
