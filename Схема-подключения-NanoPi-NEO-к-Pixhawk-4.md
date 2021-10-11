@@ -15,9 +15,10 @@
 > Подключаем один конец провода к пинам NanoPi NEO:
 * 1 -> Отвечающим за питание
 * 2 -> Земля (Gnd)
-* 3-4 -> Uart1 - (TX и RX)
-* 5-6 -> ---
-* 7-8 -> Uart1 - (RTS и CTS)
+* 3 -> Uart1 - (TX)
+* 4 -> Uart1 - (RX)
+* 7 -> Uart1 - (RTS)
+* 8 -> Uart1 - (CTS)
 
 > Другой конец провода подключаем к разъему TELEM2  у Pixhawk 4 Advanced Flight Controller.
 
