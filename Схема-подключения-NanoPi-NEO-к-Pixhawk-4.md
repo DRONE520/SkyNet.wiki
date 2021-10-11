@@ -25,8 +25,8 @@
 * 2 -> Uart1 - (RX)
 * 3 -> Uart1 - (TX)
 * 4 -> Uart1 - (RTS)
-* 7 -> Uart1 - (CTS)
-* 8 -> Земля (Gnd)
+* 5 -> Uart1 - (CTS)
+* 6 -> Земля (Gnd)
 
 ![Схема подключения](https://sun9-88.userapi.com/impg/TlfFw9PhlfClZUoZ7lfT4C52Daj82oZb-SKtZw/1E4lF8A-zsE.jpg?size=948x387&quality=96&sign=9cd711c6799e00c0c596235312ebf7da&type=album)
 
