@@ -28,8 +28,8 @@
 * 5 -> Uart1 - (CTS)
 * 6 -> Земля (Gnd)
 
-![Схема подключения](https://sun9-88.userapi.com/impg/TlfFw9PhlfClZUoZ7lfT4C52Daj82oZb-SKtZw/1E4lF8A-zsE.jpg?size=948x387&quality=96&sign=9cd711c6799e00c0c596235312ebf7da&type=album)
+![Схема подключения](https://sun9-54.userapi.com/impg/TgiISr0HZbeIrH1dfrtAZabDidm73V6hiTwocg/301wKN3JtUc.jpg?size=859x384&quality=96&sign=1431a33e7e9262c01d835c99a39fb20a&type=album)
 
 В нашем проекте NanoPi NEO будет получать питание от другого блока питания (схема приведена ниже)
-![Схема подключения](https://sun9-28.userapi.com/impg/X_d9ENq-69qXC19__0Jr104T5MV3RHDFCc0esA/pzJB0ZyUBDY.jpg?size=848x386&quality=96&sign=b2f8e4faea94b0dd1ef8e521334f9de0&type=album)
+![Схема подключения](https://sun9-54.userapi.com/impg/TgiISr0HZbeIrH1dfrtAZabDidm73V6hiTwocg/301wKN3JtUc.jpg?size=859x384&quality=96&sign=1431a33e7e9262c01d835c99a39fb20a&type=album)
 ![Схема подключения](https://sun9-32.userapi.com/impg/r5CWjSFOowPPa3KAvzs8kdXJIu1DesDnqnbqxA/hJVhbZmez8c.jpg?size=1132x413&quality=96&sign=08ac8b440d6ec41b4b1c380799c2a8bc&type=album)
