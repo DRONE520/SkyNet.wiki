@@ -27,7 +27,6 @@
 * 4 -> Uart1 - (RTS)
 * 5 -> Uart1 - (CTS)
 * 6 -> Земля (Gnd)
-
 ![Схема подключения](https://sun9-54.userapi.com/impg/TgiISr0HZbeIrH1dfrtAZabDidm73V6hiTwocg/301wKN3JtUc.jpg?size=859x384&quality=96&sign=1431a33e7e9262c01d835c99a39fb20a&type=album)
 
 В нашем проекте NanoPi NEO будет получать питание от другого блока питания (схема приведена ниже)
